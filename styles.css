@@ -99,18 +99,6 @@ h2 {
   line-height: 1.15;
   letter-spacing: -.03em;
 }
-.interest-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: .7rem 1.7rem;
-  margin: 1.15rem 0 0;
-  padding: 1.2rem 1.45rem;
-  background: var(--wash);
-  border-left: 3px solid var(--accent);
-  border-radius: 0 .35rem .35rem 0;
-  list-style: none;
-  font-weight: 700;
-}
 
 .news-list { list-style: none; margin: 1.1rem 0 0; padding: 0; }
 .news-list li {
@@ -127,7 +115,6 @@ h2 {
   font-weight: 700;
 }
 .news-list p { margin: 0; }
-.section-subheading { margin: 1.85rem 0 0; font-size: 1.25rem; }
 .publication-list { list-style: none; padding: 0; margin: .8rem 0 0; }
 .publication-list li { padding-block: .9rem; }
 .publication-list li + li { border-top: 1px solid var(--line); }
@@ -139,8 +126,9 @@ h2 {
 .timeline dt { font-size: .875rem; font-variant-numeric: tabular-nums; font-weight: 700; padding-top: .1rem; }
 .timeline dd { margin: 0; }
 .timeline dd span { display: block; }
+.internship-details p { margin: .55rem 0 0; }
 .research-timeline {
-  margin: .7rem 0 0 .35rem;
+  margin: 1.15rem 0 0 .35rem;
   padding-left: 1.25rem;
   border-left: 1px solid var(--line);
 }
@@ -168,6 +156,6 @@ h2 {
 }
 
 @media (max-width: 520px) {
-  .interest-list, .timeline > div, .news-list li { grid-template-columns: 1fr; }
+  .timeline > div, .news-list li { grid-template-columns: 1fr; }
   .timeline > div { padding-block: .55rem; }
 }
