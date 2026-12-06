@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Jinduo Zhang is a PhD student at Tsinghua University working on computational spectroscopy, spectral imaging, and terahertz detection.">
-    <title>Jinduo Zhang · Research</title>
+    <meta name="description" content="Jinduo Zhang is a PhD student at Tsinghua University working on computational spectroscopy, spectral imaging, and LLM agents.">
+    <title>Jinduo Zhang | Tsinghua University</title>
     <link rel="stylesheet" href="styles.css">
     <script src="figures.js" defer></script>
   </head>
@@ -14,12 +14,13 @@
       <div class="shell header-inner">
         <a class="site-name" href="#top">Jinduo Zhang</a>
         <nav aria-label="Main navigation">
-          <a href="#about">About</a>
+          <a href="#research">Research Interests</a>
           <a href="#news">News</a>
-          <a href="#research">Research</a>
+          <a href="#education">Education</a>
+          <a href="#internships">Internships</a>
           <a href="#publications">Publications</a>
           <a href="#scholarships">Scholarships</a>
-          <a href="#education">Education</a>
+          <a href="#public-service">Public Service</a>
         </nav>
       </div>
     </header>
@@ -29,18 +30,47 @@
         <div class="hero-copy">
           <h1 id="name">Jinduo Zhang</h1>
           <p class="local-name" lang="zh-CN">张金铎</p>
-          <p class="affiliation">PhD student · Department of Engineering Physics, Tsinghua University</p>
-          <p class="intro">I study how optical hardware and computational models can work together to recover spectral information from a limited number of measurements. My work spans metasurface spectral encoder design, hyperspectral image reconstruction, and terahertz photodetection.</p>
+          <p class="affiliation">PhD student, Department of Engineering Physics, Tsinghua University</p>
+          <p class="intro">I work on computational spectroscopy, spectral imaging, and LLM agents for scientific workflows.</p>
           <div class="hero-links">
-            <a class="button" href="#research">View research</a>
+            <a class="button" href="#research">Research interests</a>
             <a class="button button-secondary" href="https://scholar.google.com/citations?user=sEnNdqAAAAAJ&amp;hl=zh-CN">Google Scholar</a>
             <a class="button button-secondary" href="https://github.com/zjd2023">GitHub</a>
           </div>
         </div>
         <figure class="hero-figure">
           <canvas class="hero-art" id="spectral-art" width="960" height="690" aria-hidden="true"></canvas>
-          <figcaption>Spectral encoding · Conceptual illustration</figcaption>
+          <figcaption>Conceptual illustration of spectral encoding</figcaption>
         </figure>
+      </section>
+
+      <section id="research" class="section" aria-labelledby="research-title">
+        <h2 id="research-title">Research Interests</h2>
+        <ul class="interest-list">
+          <li><strong>Computational spectroscopy and spectral imaging.</strong> Spectral encoding, hyperspectral reconstruction, and inverse problems.</li>
+          <li><strong>Optoelectronic sensing.</strong> Terahertz photodetection and detector-readout co-design.</li>
+          <li><strong>LLM agents for science.</strong> Tool use and traceable research workflows.</li>
+        </ul>
+
+        <h3 class="section-subheading">Research Timeline</h3>
+        <dl class="timeline research-timeline">
+          <div>
+            <dt>2021–2024</dt>
+            <dd><strong>Circuits and chip design</strong><span>Electronic circuits and power-management IC design from my third undergraduate year through my first PhD year.</span></dd>
+          </div>
+          <div>
+            <dt>2024–2025</dt>
+            <dd><strong>Graphene terahertz detectors</strong><span>Device modeling, low-noise readout, and detector-circuit co-design.</span></dd>
+          </div>
+          <div>
+            <dt>2025–2026</dt>
+            <dd><strong>Deep learning for computational spectroscopy and imaging</strong><span>Metasurface spectral encoder design and reconstruction from coded hyperspectral measurements.</span></dd>
+          </div>
+          <div>
+            <dt>2026–Present</dt>
+            <dd><strong>LLM agents</strong><span>LLM-powered knowledge bases, tool use, and traceable research workflows.</span></dd>
+          </div>
+        </dl>
       </section>
 
       <section id="news" class="section" aria-labelledby="news-title">
@@ -61,83 +91,67 @@
         </ul>
       </section>
 
-      <section id="research" class="section" aria-labelledby="research-title">
-        <div class="section-heading">
-          <h2 id="research-title">Selected Research</h2>
-        </div>
-        <div class="research-grid">
-          <article class="project">
-            <div class="project-copy">
-              <p class="project-topic">Computational optics</p>
-              <h3>Inverse design of spectral encoders</h3>
-              <p>Developed generative models that propose metasurface structures for a target spectral response.</p>
-              <details>
-                <summary>My contribution</summary>
-                <p>I led the design of a surrogate model and two generative networks that incorporate structural periodicity and spectral priors. I also explored fine-tuning a language model to generate candidate geometries from target spectra.</p>
-              </details>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-copy">
-              <p class="project-topic">Spectral imaging</p>
-              <h3>Snapshot hyperspectral reconstruction</h3>
-              <p>Developed a reconstruction algorithm for recovering hyperspectral images from coded snapshot measurements.</p>
-              <details>
-                <summary>My contribution</summary>
-                <p>I led the algorithm design for coded aperture snapshot spectral imaging (CASSI). I turned an iterative optimization procedure into a trainable network and designed a transformer module to extract spatial and spectral features.</p>
-              </details>
-            </div>
-          </article>
-          <article class="project">
-            <div class="project-copy">
-              <p class="project-topic">Terahertz sensing</p>
-              <h3>Graphene photothermoelectric detection</h3>
-              <p>Developed a model for graphene detectors and worked on recovering weak terahertz signals.</p>
-              <details>
-                <summary>My contribution</summary>
-                <p>I led the detector modeling and signal-processing work, and designed a compact readout module using lock-in detection.</p>
-                <a class="project-link" href="#graphene-paper">Related publication</a>
-              </details>
-            </div>
-          </article>
-        </div>
+      <section id="education" class="section" aria-labelledby="education-title">
+        <h2 id="education-title">Education</h2>
+        <dl class="timeline">
+          <div>
+            <dt>2023–Present</dt>
+            <dd><strong>PhD student</strong><span>Department of Engineering Physics, Tsinghua University</span></dd>
+          </div>
+          <div>
+            <dt>2019–2023</dt>
+            <dd><strong>B.S. in Engineering Physics</strong><span>Tsinghua University</span></dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="internships" class="section" aria-labelledby="internships-title">
+        <h2 id="internships-title">Internships</h2>
+        <dl class="timeline">
+          <div>
+            <dt><time datetime="2026-06">Jun</time>–<time datetime="2026-08">Aug 2026</time></dt>
+            <dd><strong>Procter &amp; Gamble (P&amp;G)</strong><span>Built an LLM Wiki for a fragrance database to support search and recommendations.</span></dd>
+          </div>
+          <div>
+            <dt><time datetime="2022-06">Jun</time>–<time datetime="2022-08">Aug 2022</time></dt>
+            <dd><strong>China Academy of Engineering Physics (CAEP)</strong><span>Worked on power-management IC design.</span></dd>
+          </div>
+        </dl>
       </section>
 
       <section id="publications" class="section" aria-labelledby="publications-title">
         <h2 id="publications-title">Publications</h2>
         <ul class="publication-list">
+          <li>
+            <a class="publication-title" href="https://arxiv.org/abs/2611.39686">PACT: Paper Implementation with Artifact Consistency and Traceability</a>
+            <p>Z. Gong, Z. Ge, Y. Lo, L. Pan, B. Yin, G. Wan, <strong>J. Zhang</strong>, Z. Zhang, M. Zhao, A. Li, and D. Shen</p>
+            <p><cite>arXiv</cite>:2611.39686, <time datetime="2026-11-29">Nov 2026</time></p>
+          </li>
           <li id="low-temperature-paper">
             <a class="publication-title" href="https://doi.org/10.1007/s10762-026-01188-3">Low-Temperature Performance of Graphene Terahertz Photothermoelectric Detectors</a>
             <p><strong>J. Zhang</strong>, M. Chen, Y. Wang, and Z. Zhao</p>
-            <p><cite>Journal of Infrared, Millimeter, and Terahertz Waves</cite> 47(11), 79 · 2026</p>
+            <p><cite>Journal of Infrared, Millimeter, and Terahertz Waves</cite> 47(11), 79, <time datetime="2026-10-27">Oct 2026</time></p>
           </li>
           <li id="graphene-review">
             <a class="publication-title" href="https://doi.org/10.1002/advs.77374">From Sensing Mechanisms to System Co-Design: Graphene-Based Sensors and Readout Circuits</a>
             <p><strong>J. Zhang</strong>, M. Chen, G. Li, R. Liu, Y. Wang, and Z. Zhao</p>
-            <p><cite>Advanced Science</cite> 13(64), e77374 · 2026</p>
+            <p><cite>Advanced Science</cite> 13(64), e77374, <time datetime="2026-08-27">Aug 2026</time></p>
           </li>
           <li id="graphene-paper">
             <a class="publication-title" href="https://doi.org/10.1063/5.0308089">A general approach to modeling graphene field-effect transistors for photothermoelectric detection</a>
             <p><strong>J. Zhang</strong>, M. Chen, X. Hu, G. Li, R. Liu, Y. Wang, and Z. Zhao</p>
-            <p><cite>Applied Physics Letters</cite> 128(4), 043302 · 2026</p>
+            <p><cite>Applied Physics Letters</cite> 128(4), 043302, <time datetime="2026-01-26">Jan 2026</time></p>
           </li>
           <li>
             <a class="publication-title" href="https://doi.org/10.1016/j.optlastec.2024.111668">Terahertz spectrometers: A key tool bridging the electronics–photonics gap</a>
             <p>R. Liu, M. Chen, Z. Zhao, <strong>J. Zhang</strong>, and Y. Wang</p>
-            <p><cite>Optics &amp; Laser Technology</cite> 181, 111668 · 2025</p>
+            <p><cite>Optics &amp; Laser Technology</cite> 181, 111668, <time datetime="2025-02">Feb 2025</time></p>
           </li>
-          <li>
+          <li id="terahertz-readout-paper">
             <a class="publication-title" href="https://scholar.google.com/citations?view_op=view_citation&amp;user=sEnNdqAAAAAJ&amp;citation_for_view=sEnNdqAAAAAJ:d1gkVwhDpl0C">Readout Methods for Terahertz Photothermoelectric Detectors</a>
             <p><strong>J. Zhang</strong>, M. Chen, R. Liu, and Y. Wang</p>
-            <p><cite>Journal of Terahertz Science and Electronic Information Technology</cite> 22(10), 1063–1072, 1103 · 2024 · In Chinese</p>
-          </li>
-        </ul>
-        <h3 class="section-subheading">Preprints</h3>
-        <ul class="publication-list">
-          <li>
-            <a class="publication-title" href="https://arxiv.org/abs/2611.39686">PACT: Paper Implementation with Artifact Consistency and Traceability</a>
-            <p>Z. Gong, Z. Ge, Y. Lo, L. Pan, B. Yin, G. Wan, <strong>J. Zhang</strong>, Z. Zhang, M. Zhao, A. Li, and D. Shen</p>
-            <p><cite>arXiv</cite>:2611.39686 · 2026</p>
+            <p><cite>Journal of Terahertz Science and Electronic Information Technology</cite> 22(10), 1063–1072, 1103, <time datetime="2024-10">Oct 2024</time> (in Chinese)</p>
+            <p class="publication-honor">2024 Outstanding Paper Award</p>
           </li>
         </ul>
       </section>
@@ -146,41 +160,50 @@
         <h2 id="scholarships-title">Scholarships &amp; Honors</h2>
         <dl class="timeline honors-list">
           <div>
+            <dt><time datetime="2026">2026</time></dt>
+            <dd>
+              <strong>National Scholarship for Doctoral Students</strong>
+              <strong>Selected for the <a href="https://kyybgxx.cic.tsinghua.edu.cn/kybg/detail.jsp?boardid=34&amp;seq=40743">CAST Young Science and Technology Talent Cultivation Program (Doctoral Student Special Plan)</a></strong>
+            </dd>
+          </div>
+          <div>
             <dt><time datetime="2025-10">Oct 2025</time></dt>
             <dd>
-              <strong>Doctoral Student Comprehensive Excellence Award · Third Prize</strong>
-              <strong>Excellence in Social Service Award · Second Prize</strong>
+              <strong>Doctoral Student Comprehensive Excellence Scholarship (Third Prize)</strong>
+              <strong>Excellence in Social Service Scholarship (Second Prize)</strong>
               <span>Tsinghua University</span>
+              <strong>2024 Outstanding Paper Award (presented in October 2025)</strong>
+              <span><cite>Journal of Terahertz Science and Electronic Information Technology</cite>, for <a href="#terahertz-readout-paper">Readout Methods for Terahertz Photothermoelectric Detectors</a></span>
             </dd>
           </div>
           <div>
             <dt><time datetime="2024-10">Oct 2024</time></dt>
             <dd>
-              <strong>Doctoral Student Comprehensive Excellence Award · First Prize</strong>
-              <strong>Excellence in Social Service Award · Third Prize</strong>
+              <strong>Xiamen Xinlu Talent Scholarship (First Prize)</strong>
+              <strong>Excellence in Social Service Award (Third Prize)</strong>
               <span>Tsinghua University</span>
             </dd>
           </div>
           <div>
             <dt>2020–2022</dt>
             <dd>
-              <strong>Undergraduate Comprehensive Excellence Award</strong>
-              <span>Tsinghua University · Awarded in three consecutive years</span>
+              <strong>Undergraduate Comprehensive Excellence Scholarship</strong>
+              <span>Tsinghua University, 2020–2021 and 2021–2022 academic years</span>
             </dd>
+          </div>
+          <div>
+            <dt><time datetime="2020">2020</time></dt>
+            <dd><strong>He Dongchang Scholarship</strong><span>Department of Engineering Physics, Tsinghua University</span></dd>
           </div>
         </dl>
       </section>
 
-      <section id="education" class="section" aria-labelledby="education-title">
-        <h2 id="education-title">Education</h2>
+      <section id="public-service" class="section" aria-labelledby="public-service-title">
+        <h2 id="public-service-title">Public Service</h2>
         <dl class="timeline">
           <div>
-            <dt>2023–Present</dt>
-            <dd><strong>Doctoral studies</strong><span>Department of Engineering Physics, Tsinghua University</span></dd>
-          </div>
-          <div>
-            <dt>2019–2023</dt>
-            <dd><strong>Undergraduate studies</strong><span>Department of Engineering Physics, Tsinghua University</span></dd>
+            <dt><time datetime="2022">2022</time></dt>
+            <dd><strong>Volunteer, Beijing 2022 Olympic Winter Games</strong></dd>
           </div>
         </dl>
       </section>
