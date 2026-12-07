@@ -36,7 +36,14 @@ cite { font-style: normal; }
   border-top: 3px solid var(--accent);
   border-bottom: 1px solid var(--line);
 }
-.header-inner, .footer-inner {
+.header-inner {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: .35rem clamp(1rem, 2.5vw, 1.75rem);
+  padding-block: .9rem;
+}
+.footer-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -49,13 +56,24 @@ cite { font-style: normal; }
   font-weight: 700;
   text-decoration: none;
 }
-nav { display: flex; flex-wrap: wrap; gap: .1rem clamp(.8rem, 2vw, 1.45rem); }
+nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .1rem clamp(.8rem, 2vw, 1.45rem); }
 nav a {
   padding-block: .3rem;
   font-size: .9rem;
   text-decoration: none;
 }
 nav a:hover { text-decoration: underline; }
+.language-switch {
+  justify-self: end;
+  padding: .3rem .75rem;
+  border: 1px solid var(--line);
+  border-radius: .35rem;
+  background: var(--wash);
+  font-size: .9rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.language-switch:hover { border-color: var(--accent); text-decoration: underline; }
 
 main.shell { padding-bottom: clamp(3rem, 7vw, 5rem); }
 .hero {
@@ -69,11 +87,12 @@ h1, h2 { margin: 0; font-weight: 700; }
 h1 { font-size: clamp(2.8rem, 6.1vw, 4.85rem); letter-spacing: -.05em; line-height: 1.05; }
 .local-name {
   margin: .36rem 0 0;
-  font-family: SimHei, "黑体", "Noto Sans CJK SC", sans-serif;
   font-size: 1.3rem;
   font-weight: 700;
   letter-spacing: .13em;
 }
+.local-name:lang(zh-CN), h1:lang(zh-CN) { font-family: SimHei, "黑体", "Noto Sans CJK SC", sans-serif; }
+h1:lang(zh-CN) { letter-spacing: .04em; }
 .affiliation { margin: 1.1rem 0 .85rem; font-weight: 700; }
 .intro { max-width: 32rem; margin: 0; font-size: 1.06rem; }
 .hero-links, .hero-email { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; font-size: .94rem; }
@@ -129,7 +148,7 @@ h2 {
 .timeline > div { display: grid; gap: .15rem 1rem; grid-template-columns: 10rem minmax(0, 1fr); padding-block: .65rem; }
 .timeline dt { font-size: .875rem; font-variant-numeric: tabular-nums; font-weight: 700; padding-top: .1rem; }
 .timeline dd { margin: 0; }
-.timeline dd span { display: block; }
+.timeline dd > span { display: block; }
 .internship-details p { margin: .55rem 0 0; }
 .research-timeline {
   margin: 1.15rem 0 0 .35rem;
@@ -154,7 +173,8 @@ h2 {
 
 @media (max-width: 720px) {
   .shell { width: calc(100% - 2.5rem); }
-  .header-inner { gap: .35rem 1rem; padding-block: .7rem; }
+  .header-inner { grid-template-columns: minmax(0, 1fr) auto; padding-block: .7rem; }
+  .header-inner nav { grid-column: 1 / -1; grid-row: 2; justify-content: flex-start; }
   .hero { grid-template-columns: 1fr; }
   .hero-portrait { width: min(100%, 15rem); }
 }
